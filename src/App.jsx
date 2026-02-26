@@ -22,6 +22,8 @@ import AppointmentManagement from "./pages/admin/AppointmentManagement";
 
 /* DOCTOR */
 import DoctorDashboard from "./pages/dashboards/DoctorDashboard";
+import DoctorPatientHistory from "./pages/doctor/DoctorPatientHistory";
+import DoctorPaymentStatus from "./pages/doctor/DoctorPaymentStatus";
 
 /* PATIENT */
 import PatientDashboard from "./pages/patient/PatientDashboard";
@@ -118,7 +120,24 @@ export default function App() {
         />
 
         {/* ================= DOCTOR ================= */}
+        
+        <Route
+  path="/doctor/history"
+  element={
+    <ProtectedRoute roles={["DOCTOR"]}>
+      <DoctorPatientHistory />
+    </ProtectedRoute>
+  }
+/>
 
+<Route
+  path="/doctor/payments"
+  element={
+    <ProtectedRoute roles={["DOCTOR"]}>
+      <DoctorPaymentStatus />
+    </ProtectedRoute>
+  }
+/>
         <Route
           path="/doctor-dashboard"
           element={

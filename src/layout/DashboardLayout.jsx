@@ -20,10 +20,10 @@ export default function DashboardLayout({ children, role }) {
       {/* ================= SIDEBAR ================= */}
       <div className="sidebar-pro">
 
-        <div className="brand-section">
+        {/* <div className="brand-section">
           <h3 className="brand-title">MediCare+</h3>
           <span className="role-badge">{role}</span>
-        </div>
+        </div> */}
 
         <ul className="menu-list">
 
@@ -38,6 +38,7 @@ export default function DashboardLayout({ children, role }) {
 
           {role === "ADMIN" && (
             <>
+            
               <li className={isActive("/patients")} onClick={() => navigate("/patients")}>👥 Patients</li>
               <li className={isActive("/doctors")} onClick={() => navigate("/doctors")}>👨‍⚕ Doctors</li>
               <li className={isActive("/appointments")} onClick={() => navigate("/appointments")}>📅 Appointments</li>
@@ -45,11 +46,35 @@ export default function DashboardLayout({ children, role }) {
             </>
           )}
 
-          {role === "DOCTOR" && (
+          {/* {role === "DOCTOR" && (
             <>
               <li className={isActive("/doctor-dashboard")} onClick={() => navigate("/doctor-dashboard")}>📊 Dashboard</li>
             </>
-          )}
+          )} */}
+          {role === "DOCTOR" && (
+  <>
+    <li
+      className={isActive("/doctor-dashboard")}
+      onClick={() => navigate("/doctor-dashboard")}
+    >
+      📊 Dashboard
+    </li>
+
+    <li
+      className={isActive("/doctor/history")}
+      onClick={() => navigate("/doctor/history")}
+    >
+      🧾 Patient History
+    </li>
+
+    <li
+      className={isActive("/doctor/payments")}
+      onClick={() => navigate("/doctor/payments")}
+    >
+      💳 Payment Status
+    </li>
+  </>
+)}
 
           {role === "PATIENT" && (
             <>
@@ -69,9 +94,9 @@ export default function DashboardLayout({ children, role }) {
       </div>
 
       {/* ================= CONTENT ================= */}
-      <div className="content-area-pro">
+       <div className="content-area-pro">
         <div className="topbar-pro">
-          Welcome, {localStorage.getItem("fullName")}
+          {/* Welcome, {localStorage.getItem("fullName")} */}
         </div>
 
         <div className="page-content">
@@ -98,6 +123,7 @@ export default function DashboardLayout({ children, role }) {
           display: flex;
           flex-direction: column;
           box-shadow: 4px 0 20px rgba(0,0,0,0.15);
+          margin-top:78px;
         }
 
         .brand-section {
@@ -117,17 +143,18 @@ export default function DashboardLayout({ children, role }) {
         .menu-list {
           list-style: none;
           padding: 0;
-          margin: 0;
+          margin: 12px;
           flex: 1;
         }
 
         .menu-list li {
           padding: 12px 15px;
-          margin-bottom: 12px;
           border-radius: 10px;
           cursor: pointer;
           transition: all 0.3s ease;
           font-weight: 500;
+          // margin-top:10px;
+          // margin-bottom:15px;
         }
 
         .menu-list li:hover {
@@ -166,7 +193,7 @@ export default function DashboardLayout({ children, role }) {
 
         .topbar-pro {
           background: white;
-          padding: 18px 30px;
+          padding: 28px 30px;
           font-weight: 600;
           box-shadow: 0 2px 10px rgba(0,0,0,0.05);
         }

@@ -181,7 +181,7 @@ export default function Login() {
         .login-page {
           position: relative;
           height: 100vh;
-          background: url("https://imagdfes.unsplash.com/photo-1582750433449-648ed127bb54") no-repeat center center/cover;
+          // background: url("https://imagdfes.unsplash.com/photo-1582750433449-648ed127bb54") no-repeat center center/cover;
           display: flex;
           align-items: center;
           justify-content: center;
@@ -200,6 +200,7 @@ export default function Login() {
           width: 100%;
           max-width: 420px;
           padding: 20px;
+          margin-top:50px;
         }
 
         .login-card {

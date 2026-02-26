@@ -125,7 +125,7 @@ export default function Navbar() {
       <style>{`
 
         .custom-navbar {
-          background: transparent;
+          background: rgba(13, 36, 90, 0.95);
           transition: all 0.4s ease;
           padding: 12px 0;
         }

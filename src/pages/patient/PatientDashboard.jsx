@@ -191,7 +191,7 @@ export default function PatientDashboard() {
   const recentAppointments = appointments.slice(0, 5);
 
   return (
-    <div className="container">
+    <div className="container mt-4">
 
       <h3 className="mb-4">📊 Patient Dashboard</h3>
 

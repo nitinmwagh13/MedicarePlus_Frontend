@@ -122,7 +122,7 @@ export default function Register() {
         .register-page {
           position: relative;
           height: 100vh;
-          background: url("https://imadsges.unsplash.com/photo-1579684385127-1ef15d508118") no-repeat center center/cover;
+          // background: url("https://imadsges.unsplash.com/photo-1579684385127-1ef15d508118") no-repeat center center/cover;
           display: flex;
           align-items: center;
           justify-content: center;
@@ -131,7 +131,7 @@ export default function Register() {
         .overlay {
           position: absolute;
           width: 100%;
-          height: 100%;
+          height: 1000px;
           background: linear-gradient(135deg, rgba(0,0,0,0.7), rgba(0,150,136,0.7));
         }
 
@@ -139,8 +139,10 @@ export default function Register() {
           position: relative;
           z-index: 2;
           width: 100%;
+          height:auto;
           max-width: 450px;
-          padding: 20px;
+          padding: 5px;
+          margin-top:230px;
         }
 
         .register-card {
